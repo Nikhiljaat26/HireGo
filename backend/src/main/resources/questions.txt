@@ -1,0 +1,81 @@
+# Format: Skill|Question|Correct answer|Wrong 1|Wrong 2|Wrong 3
+Java|Which keyword prevents a class from being subclassed?|final|static|abstract|private
+Java|Which collection does not allow duplicate elements?|HashSet|ArrayList|LinkedList|ArrayDeque
+Java|What is the default value of a boolean field?|false|true|null|0
+Java|How many bits does an int use in Java?|32|16|64|It depends on the platform
+Java|Which method is the entry point of a Java program?|public static void main(String[] args)|public void main()|static main()|void run()
+Java|Which class is the superclass of every Java class?|Object|Class|Base|Root
+Java|What does JVM stand for?|Java Virtual Machine|Java Variable Method|Java Verified Module|Joint Virtual Machine
+Java|What is the default modifier of an interface method (without default or static)?|public abstract|private|protected|final
+Java|The String class is:|Immutable|Mutable|A primitive type|A keyword
+Java|Which construct is used to handle exceptions?|try-catch|if-else|switch|assert
+Java|Which operator compares object references?|==|=|equals|===
+Java|Which map keeps entries in insertion order?|LinkedHashMap|HashMap|Hashtable|ConcurrentHashMap
+Java|Method overloading means:|Same name with different parameters|Same signature in a subclass|Hiding a field|Making a method private
+Java|Which keyword refers to the parent class?|super|this|parent|base
+Java|Which of these is a checked exception?|IOException|NullPointerException|ArithmeticException|IndexOutOfBoundsException
+Java|Which interface is commonly implemented to define a thread task?|Runnable|Cloneable|Serializable|Comparable
+Java|Garbage collection frees:|Unreachable objects|All local variables|Static methods|Compiled classes
+Java|Which of these is NOT a primitive type?|String|int|char|double
+Java|Compared with an array, an ArrayList is:|Resizable|Fixed size|Limited to primitives|Immutable
+Java|Which access modifier is the most restrictive?|private|protected|public|package-private
+JavaScript|What does typeof null return?|"object"|"null"|"undefined"|"number"
+JavaScript|Which operator checks value and type equality?|===|==|=|!=
+JavaScript|Which keyword declares a block-scoped constant?|const|var|static|define
+JavaScript|Which array method returns a new array of transformed items?|map|forEach|push|splice
+JavaScript|What does JSON.parse do?|Converts a JSON string to an object|Converts an object to a string|Deletes keys|Fetches data
+JavaScript|What are the states of a Promise?|pending, fulfilled, rejected|open, closed, done|waiting, running, stopped|start, stop, error
+JavaScript|Which array method adds an item to the end?|push|pop|shift|unshift
+JavaScript|How does "this" behave inside an arrow function?|It is inherited from the surrounding scope|It is always window|It is always undefined|It is bound at call time
+JavaScript|What is NaN === NaN?|false|true|undefined|It throws an error
+JavaScript|Which keyword pauses an async function until a promise settles?|await|yield|pause|stop
+JavaScript|What is hoisted to the top of its scope?|var and function declarations|let values|Arrow function bodies|Object literals
+JavaScript|What handles asynchronous callbacks in the browser?|The event loop|The CSS engine|The garbage collector|The DNS resolver
+JavaScript|Which method joins two arrays into a new array?|concat|split|trim|fill
+JavaScript|What is a closure?|A function that remembers its outer scope|A loop|A syntax error|A class
+JavaScript|Which value is falsy?|0|"0"|[]|{}
+JavaScript|Which call converts a string to a number?|Number("42")|String(42)|Boolean(42)|Symbol(42)
+JavaScript|Which syntax is the spread operator?|...|=>|??|::
+JavaScript|Which operator is nullish coalescing?|??|logical OR (two bars)|&&|?:
+JavaScript|What does setTimeout do?|Runs a callback after a delay|Runs a callback repeatedly|Blocks the page|Runs on page load only
+JavaScript|How long does localStorage data last?|Until it is cleared, across sessions|Until the tab closes|One minute|Only on the server
+Python|Which syntax creates a list?|[1, 2, 3]|(1, 2, 3)|{1, 2, 3}|<1, 2, 3>
+Python|Which type is immutable?|tuple|list|dict|set
+Python|Which keyword defines a function?|def|func|function|fn
+Python|What does len([1, 2, 3]) return?|3|2|4|It raises an error
+Python|How do you read a dictionary value by key?|d["key"]|d.key|d->key|d(key)
+Python|Which symbol starts a comment?|#|//|--|/*
+Python|Which construct handles exceptions?|try/except|try/catch|on error|rescue
+Python|What is 3 // 2?|1|1.5|2|0
+Python|Which is a list comprehension?|[x * 2 for x in range(3)]|[for x in range(3): x * 2]|list(x * 2, range(3))|(x * 2 loop 3)
+Python|Which tool installs Python packages?|pip|npm|gem|cargo
+Python|What does self refer to in a method?|The current instance|The class itself|The module|The parent class
+Python|Which keyword makes a function a generator?|yield|gen|emit|produce
+Python|What is None?|The single value of NoneType|Zero|An empty string|Always False
+Python|How do you import the math module?|import math|include math|using math|require math
+Python|What is "ab" * 2?|abab|ab2|aabb|An error
+Python|What is the risk of a mutable default argument?|State is shared between calls|A syntax error|Slower code|Nothing
+Python|Which statement opens a file and closes it safely?|with open(...)|file.open|fopen|read()
+Python|What is type(5.0)?|float|int|double|decimal
+Python|A set automatically removes:|Duplicates|None values|Keys|Strings
+Python|Which dict method returns its keys?|keys()|getkeys()|index()|names()
+SQL|Which statement retrieves data?|SELECT|GET|FETCH|PULL
+SQL|Which clause filters rows?|WHERE|LIMIT|FILTER|ORDER
+SQL|Which clause sorts results?|ORDER BY|SORT BY|GROUP BY|ARRANGE
+SQL|Which keyword removes duplicate rows from results?|DISTINCT|UNIQUE|DIFFERENT|ONLY
+SQL|Which counts all rows?|COUNT(*)|SUM(*)|TOTAL()|NUMBER()
+SQL|Which returns only rows that match in both tables?|INNER JOIN|UNION|INTERSECT|TRUNCATE
+SQL|A primary key:|Uniquely identifies each row|Allows duplicates|Is always optional|Stores images
+SQL|Which clause filters groups after GROUP BY?|HAVING|WHERE|LIKE|IN
+SQL|Which statement adds a new row?|INSERT INTO|ADD ROW|PUT|APPEND
+SQL|Which statement changes existing rows?|UPDATE|MODIFY|CHANGE|ALTER ROW
+SQL|Which statement quickly removes all rows from a table?|TRUNCATE|REMOVE|CLEAR|SHRINK
+SQL|What does LIKE '%a' match?|Values ending with a|Values starting with a|Values equal to a|Values containing only a
+SQL|A foreign key:|Links to a key in another table|Encrypts a column|Sorts rows|Counts rows
+SQL|Which function returns the average?|AVG|MEAN|MID|MED
+SQL|What does NULL mean?|Unknown or missing value|Zero|An empty string|False
+SQL|What does LEFT JOIN return?|All rows from the left table|Only matching rows|All rows from the right table|No rows
+SQL|Which clause limits the number of rows returned (MySQL/PostgreSQL)?|LIMIT|STOP|MAXROWS|CAP
+SQL|Which is a DDL statement?|CREATE TABLE|SELECT|INSERT|UPDATE
+SQL|What is the purpose of an index?|Speed up lookups|Store backups|Encrypt rows|Delete duplicates
+SQL|GROUP BY is usually used with:|Aggregate functions|DROP|TRUNCATE|GRANT
